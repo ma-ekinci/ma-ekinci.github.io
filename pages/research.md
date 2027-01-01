@@ -24,6 +24,14 @@ Do our brains align temporally when we aesthetically agree or disagree while wat
 We investigate whether aesthetic processing affects multisensory integration in the brain. In an fMRI study, participants were presented with audio-only, video-only, and audiovisual stimuli associated with varying levels of aesthetic pleasure. We conducted both univariate and multivariate analyses to investigate whether multisensory superadditivity is enhanced for aesthetically appealing stimuli and whether aesthetic processing influences the decoding accuracy of different sensory modalities.
 
 ---
+
+# 2027
+
+## Similar gaze patterns reflect similar aesthetic experiences
+Do people who explore the scene similarly also evaluate aesthetics in a similar way? In two experiments, participants watched the documentary “Home” while their eye movements were recorded. In Experiment 1, participants continuously rated aesthetic experience throughout the movie, whereas in Experiment 2, they watched the first half without a task and rated aesthetic experience only during the second half. Inter-individual similarity in gaze patterns, assessed using fixation heatmaps across time, predicted similarity in aesthetic appeal judgments in both experiments. Notably, in Experiment 2, gaze similarity during free viewing in the first half of the movie predicted similarity in aesthetic ratings during the second half, indicating that incidental eye movement patterns predict aesthetic experiences. Together, these results show that shared gaze patterns are linked to shared aesthetic experiences under naturalistic, dynamic viewing conditions.
+
+[Paper](https://www.sciencedirect.com/science/article/pii/S0010027726003872?via%3Dihub)
+
 # 2026
 
 ## From pixels to pleasure: Visual features explain dynamic aesthetic experiences across distinct movie content
@@ -34,12 +42,9 @@ Can we explain aesthetic experiences using combination of visual features? In tw
 [2026 VSS abstract](https://www.visionsciences.org/presentation/?id=3203)
 
 
----
 
-## Shared gaze reflects shared aesthetic experiences
-Do people who explore the scene similarly also evaluate aesthetics in a similar way? In two experiments, participants watched the documentary “Home” while their eye movements were recorded. In Experiment 1, participants continuously rated aesthetic experience throughout the movie, whereas in Experiment 2, they watched the first half without a task and rated aesthetic experience only during the second half. Inter-individual similarity in gaze patterns, assessed using fixation heatmaps across time, predicted similarity in aesthetic appeal judgments in both experiments. Notably, in Experiment 2, gaze similarity during free viewing in the first half of the movie predicted similarity in aesthetic ratings during the second half, indicating that incidental eye movement patterns predict aesthetic experiences. Together, these results show that shared gaze patterns are linked to shared aesthetic experiences under naturalistic, dynamic viewing conditions.
 
-[Preprint](https://www.biorxiv.org/content/10.64898/2026.01.30.702749v1)
+
 
 
 
